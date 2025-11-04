@@ -1,8 +1,8 @@
-import Cola from "../../assets/evanscola.png";
+import Cola from "../../assets/evanscola.jpeg";
 import Bela from "../../assets/evansbela.png";
-import Vita from "../../assets/evansvita.png";
-import Calci from "../../assets/evanscalci.png";
-import Mila from "../../assets/evansmila.png";
+import Vita from "../../assets/evanscalci.jpeg";
+import Calci from "../../assets/evanscalci.jpeg";
+import Mila from "../../assets/evanscola.jpeg";
 
 export const PRODUCTS = [
   {

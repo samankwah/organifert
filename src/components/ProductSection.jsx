@@ -1,8 +1,8 @@
 import PropTypes from "prop-types";
 import styled from "styled-components";
 import { Link } from "react-router-dom";
-import Cola from "../assets/evanscola.png";
-import Mila from "../assets/evansmila.png";
+import Cola from "../assets/evanscola.jpeg";
+import Mila from "../assets/evanscola.jpeg";
 import { PRODUCTS } from "./constants";
 import ScrollToTopButton from "../components/ScrollToTopButton";
 

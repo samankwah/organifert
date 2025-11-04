@@ -54,18 +54,6 @@ const Navbar = () => {
               About EvansOkyereFarms
             </Link>
           </li>
-          <li>
-            <button
-              onClick={() =>
-                document
-                  .getElementById("search")
-                  ?.scrollIntoView({ behavior: "smooth" })
-              }
-              className="text-lg hover:underline"
-            >
-              🔍 Search
-            </button>
-          </li>
         </ul>
 
         {/* Mobile Menu Toggle */}
@@ -136,19 +124,6 @@ const Navbar = () => {
               >
                 About Us
               </Link>
-            </li>
-            <li>
-              <button
-                onClick={() => {
-                  setIsMenuOpen(false);
-                  document
-                    .getElementById("search")
-                    ?.scrollIntoView({ behavior: "smooth" });
-                }}
-                className="w-full text-left text-lg hover:bg-gray-100 py-2"
-              >
-                🔍 Search
-              </button>
             </li>
           </ul>
         </>

@@ -60,11 +60,6 @@ const Footer = () => {
                 Products & Services
               </a>
             </li>
-            <li>
-              <a href="#" className="hover:underline">
-                Careers
-              </a>
-            </li>
           </ul>
         </div>
 

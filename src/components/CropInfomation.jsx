@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import styled from "styled-components";
 import PropTypes from "prop-types"; // Import PropTypes
 import Breadcrumb from "../components/Breadcrumb"; // Import the dynamic Breadcrumb component
-import Cabbage from "../assets/cabbage.png";
+import Cabbage from "../assets/cabbage.jpeg";
 import Cocoa from "../assets/cocoa.png";
 import Maize from "../assets/maize.png";
 import Onion from "../assets/onion.png";
