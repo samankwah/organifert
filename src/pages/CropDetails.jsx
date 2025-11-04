@@ -1,14 +1,14 @@
 import { useParams } from "react-router-dom";
-import Cabbage from "../assets/cabbage.png";
+import Cabbage from "../assets/cabbage.jpeg";
 import Cocoa from "../assets/cocoa.png";
 import Maize from "../assets/maize.png";
 import Onion from "../assets/onion.png";
 import Rice from "../assets/rice.png";
 import Tomato from "../assets/tomato.png";
-import NTester from "../assets/ntester.png";
-import Megalab from "../assets/megalab.png";
-import ImageIt from "../assets/imageit.png";
-import SoilAnalysis from "../assets/soilanalysis.png";
+import NTester from "../assets/ntester.jpeg";
+import Megalab from "../assets/megalab1.jpeg";
+import ImageIt from "../assets/imageit.jpeg";
+import SoilAnalysis from "../assets/ntester1.jpeg";
 
 const cropDetails = {
   1: {
@@ -122,11 +122,7 @@ const CropDetails = () => {
             </div>
           ))}
         </div>
-        <div className="text-center mt-8">
-          <button className="px-6 py-2 bg-red-700 text-white rounded-md hover:bg-red-700 transition">
-            Explore Deficiency Solutions
-          </button>
-        </div>
+        <div className="text-center mt-8"></div>
       </div>
 
       {/* Articles Section */}
@@ -146,9 +142,6 @@ const CropDetails = () => {
                   Learn actionable tips and insights for better {crop.name}{" "}
                   care.
                 </p>
-                <button className="px-4 py-2 bg-red-700 text-white rounded-md hover:bg-red-700 transition">
-                  Read More
-                </button>
               </div>
             ))}
           </div>
