@@ -1,14 +1,14 @@
 import { useParams } from "react-router-dom";
-import Cabbage from "../assets/cabbage.png";
-import Cocoa from "../assets/cocoa.png";
+import Cabbage from "../assets/cabbage.jpeg";
+import Snail from "../assets/snail.jpeg";
 import Maize from "../assets/maize.png";
 import Onion from "../assets/onion.png";
-import Rice from "../assets/rice.png";
+import Broilers from "../assets/chicken.jpeg";
 import Tomato from "../assets/tomato.png";
-import NTester from "../assets/ntester.png";
-import Megalab from "../assets/megalab.png";
-import ImageIt from "../assets/imageit.png";
-import SoilAnalysis from "../assets/soilanalysis.png";
+import NTester from "../assets/ntester.jpeg";
+import Megalab from "../assets/megalab1.jpeg";
+import ImageIt from "../assets/imageit.jpeg";
+import SoilAnalysis from "../assets/ntester1.jpeg";
 
 const cropDetails = {
   1: {
@@ -23,16 +23,26 @@ const cropDetails = {
     nutrients: ["N", "P", "K", "Ca", "Mg", "S", "B", "Zn", "Mn"],
   },
   2: {
-    name: "Cocoa",
+    name: "Snail",
     details:
-      "Cocoa, the foundation of organic chocolate production, benefits from natural farming methods. It thrives in tropical climates with the use of organic mulch, compost, and pest control practices, ensuring sustainable yields and improved soil health.",
-    image: Cocoa,
+      "Snails are a valuable source of protein and are easy to rear under small-scale or commercial setups. They thrive in cool, moist environments and feed on vegetables, fruits, and calcium-rich materials that strengthen their shells. Snail farming (heliciculture) is an eco-friendly and profitable agribusiness, requiring minimal space and feed costs.",
+    image: Snail,
     articles: [
-      "Organic cocoa farming best practices",
-      "Improving soil health for sustainable cocoa production",
+      "Best practices for snail farming in Ghana",
+      "Feeding and housing requirements for healthy snail growth",
     ],
-    nutrients: ["N", "P", "K", "Ca", "Mg", "S", "Zn", "Cu", "B"],
+    nutrients: [
+      "Protein",
+      "Calcium",
+      "Iron",
+      "Magnesium",
+      "Phosphorus",
+      "Vitamin A",
+      "Vitamin E",
+      "Selenium",
+    ],
   },
+
   3: {
     name: "Maize",
     details:
@@ -67,15 +77,24 @@ const cropDetails = {
     nutrients: ["N", "P", "K", "S", "Zn", "B", "Cu"],
   },
   5: {
-    name: "Rice",
+    name: "Chicken Broilers",
     details:
-      "Rice thrives with organic methods such as natural water management, bio-fertilizers, and organic pest control. These techniques ensure sustainability while preserving biodiversity in paddy ecosystems.",
-    image: Rice,
+      "Broiler chickens are raised primarily for meat production and are known for their fast growth rate and high feed conversion efficiency. Successful broiler farming requires proper housing, temperature control, balanced nutrition, and biosecurity measures to prevent diseases. With good management and care, broilers can reach market weight within 6 to 8 weeks, providing a reliable source of income for farmers.",
+    image: Broilers,
     articles: [
-      "Sustainable practices for organic rice farming",
-      "Optimizing nutrient management in organic paddy fields",
+      "Essential management practices for broiler chicken farming",
+      "Feeding and housing requirements for healthy broiler growth",
     ],
-    nutrients: ["N", "P", "K", "S", "Zn", "Fe", "Mg", "Mn"],
+    nutrients: [
+      "Protein",
+      "Iron",
+      "Zinc",
+      "Phosphorus",
+      "Vitamin B6",
+      "Vitamin B12",
+      "Niacin",
+      "Selenium",
+    ],
   },
 };
 
@@ -122,11 +141,7 @@ const CropDetails = () => {
             </div>
           ))}
         </div>
-        <div className="text-center mt-8">
-          <button className="px-6 py-2 bg-red-700 text-white rounded-md hover:bg-red-700 transition">
-            Explore Deficiency Solutions
-          </button>
-        </div>
+        <div className="text-center mt-8"></div>
       </div>
 
       {/* Articles Section */}
@@ -146,9 +161,6 @@ const CropDetails = () => {
                   Learn actionable tips and insights for better {crop.name}{" "}
                   care.
                 </p>
-                <button className="px-4 py-2 bg-red-700 text-white rounded-md hover:bg-red-700 transition">
-                  Read More
-                </button>
               </div>
             ))}
           </div>

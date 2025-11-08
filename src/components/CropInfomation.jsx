@@ -2,24 +2,21 @@ import { Link } from "react-router-dom";
 import styled from "styled-components";
 import PropTypes from "prop-types"; // Import PropTypes
 import Breadcrumb from "../components/Breadcrumb"; // Import the dynamic Breadcrumb component
-import Cabbage from "../assets/cabbage.png";
-import Cocoa from "../assets/cocoa.png";
+import Cabbage from "../assets/cabbage.jpeg";
+import Snail from "../assets/snail.jpeg";
 import Maize from "../assets/maize.png";
 import Onion from "../assets/onion.png";
-import Rice from "../assets/rice.png";
+import Broilers from "../assets/chicken.jpeg";
 import Tomato from "../assets/tomato.png";
 import ScrollToTopButton from "../components/ScrollToTopButton";
 
 const crops = [
   { id: 1, name: "Cabbage", image: Cabbage },
-  { id: 2, name: "Cocoa", image: Cocoa },
+  { id: 2, name: "Snail", image: Snail },
   { id: 3, name: "Maize", image: Maize },
   { id: 4, name: "Onion", image: Onion },
-  { id: 5, name: "Rice", image: Rice },
+  { id: 5, name: "Broilers", image: Broilers },
   { id: 6, name: "Tomato", image: Tomato },
-  // { id: 4, name: "Onion", image: Onion },
-  // { id: 5, name: "Rice", image: Rice },
-  // { id: 6, name: "Tomato", image: Tomato },
 ];
 
 // Styled Components

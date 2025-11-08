@@ -1,11 +1,11 @@
 import React from "react";
 import { useNavigate, Link, useLocation } from "react-router-dom";
-import NTester from "../assets/ntester.png";
+import NTester from "../assets/ntester.jpeg";
 import ChectIt from "../assets/checkit.png";
 import ImageIt from "../assets/imageit.png";
-import SoilAnalysis from "../assets/soilanalysis.png";
+import SoilAnalysis from "../assets/ntester1.jpeg";
 import LeafAnalysis from "../assets/leaf-analysis.png";
-import Megalab from "../assets/megalab.png";
+import Megalab from "../assets/megalab1.jpeg";
 import ScrollToTopButton from "../components/ScrollToTopButton";
 
 const FarmerToolBox = ({ showBreadCrumb = true }) => {
